@@ -263,7 +263,7 @@ function startManualSelection() {
 
     const startBtn = document.getElementById('prompt-folding-start-select');
     startBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> ${t`選擇中...`}`;
-    startBtn.style.background = 'rgba(255, 255, 255, 0.1)';
+    startBtn.style.background = 'var(--SmartThemeBlurTintColor, rgba(255, 255, 255, 0.1))';
     startBtn.style.opacity = '0.5';
     startBtn.style.pointerEvents = 'none';
     startBtn.id = 'prompt-folding-finish-select';

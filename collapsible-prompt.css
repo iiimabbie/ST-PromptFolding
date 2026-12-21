@@ -51,9 +51,10 @@
     font-family: 'Font Awesome 6 Free';
     font-weight: 900;
     /* font-size: 0.75em; */
-    color: #aaa;
+    color: var(--SmartThemeBodyColor, #aaa);
+    opacity: 0.7;
     margin: 4px;
-    transition: transform 0.2s ease-in-out;
+    transition: transform 0.2s ease-in-out, opacity 0.2s ease-in-out;
     display: inline-block;
     /* 確保 transform 生效 */
     flex-shrink: 0;
@@ -92,7 +93,7 @@
     /* 邊線對齊箭頭中間：箭頭外距 4px + 寬 1em 的一半 - 線寬一半；
        內距扣掉同樣的量，群組裡的列位置不變 */
     padding-left: calc(20.5px - 0.5em);
-    border-left: 1px solid #444;
+    border-left: 1px solid var(--SmartThemeBorderColor, #444);
     margin-left: calc(4px + 0.5em - 0.5px);
     margin-top: 5px;
     /* 內容和標題之間加點間距 */
@@ -102,7 +103,8 @@
 ------------------------------------------------------------ */
 .mingyu-prompt-group-content:empty::after {
     content: '(空群組)';
-    color: #666;
+    color: var(--SmartThemeBodyColor, #666);
+    opacity: 0.6;
     font-style: italic;
     font-size: 0.9em;
     padding: 5px 0;
@@ -112,12 +114,13 @@
 /* 11. Hover 效果
 ------------------------------------------------------------ */
 .mingyu-prompt-group>summary:hover {
-    background-color: rgba(255, 255, 255, 0.05);
+    background-color: color-mix(in srgb, var(--SmartThemeBodyColor, #fff) 6%, transparent);
     border-radius: 4px;
 }
 
 .mingyu-prompt-group>summary:hover::before {
-    color: #fff;
+    color: var(--SmartThemeBodyColor, #fff);
+    opacity: 1;
     /* 懸停時箭頭變亮 */
 }
 
@@ -145,22 +148,6 @@
     to {
         opacity: 1;
         transform: translateY(0);
-    }
-}
-
-/* 14. 深色主題適配
------------------------------------------------------------- */
-@media (prefers-color-scheme: light) {
-    .mingyu-prompt-group>summary::before {
-        color: #666;
-    }
-
-    .mingyu-prompt-group-content {
-        border-left-color: #ddd;
-    }
-
-    .mingyu-prompt-group>summary:hover {
-        background-color: rgba(0, 0, 0, 0.05);
     }
 }
 
@@ -227,10 +214,11 @@
 #prompt-folding-settings {
     position: relative;
     /* 為了讓絕對定位的子元素 (如版本資訊) 相對此容器定位 */
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255, 255, 255, 0.1));
     border-radius: 8px;
     padding: 15px;
-    background: rgba(0, 0, 0, 0.2);
+    background: var(--SmartThemeBlurTintColor, rgba(0, 0, 0, 0.2));
+    color: var(--SmartThemeBodyColor, inherit);
 }
 
 #prompt-folding-settings h3 {
@@ -242,7 +230,8 @@
 #prompt-folding-settings .notes {
     display: block;
     margin-bottom: 8px;
-    color: #aaa;
+    color: var(--SmartThemeBodyColor, #aaa);
+    opacity: 0.7;
 }
 
 #prompt-folding-dividers {
@@ -271,7 +260,7 @@
 }
 
 .mingyu-help-icon:hover {
-    background-color: var(--SmartThemeQuotColor, rgba(255, 255, 255, 0.2));
+    background-color: color-mix(in srgb, var(--SmartThemeBodyColor, #fff) 15%, var(--SmartThemeBlurTintColor, transparent));
     transform: scale(1.1);
 }
 
@@ -288,7 +277,7 @@
     bottom: 5px;
     right: 10px;
     font-size: 0.7em;
-    color: #888;
+    color: var(--SmartThemeBodyColor, #888);
     opacity: 0.7;
 }
 
@@ -337,10 +326,11 @@ li.completion_prompt_manager_prompt:has(.mingyu-header-checkbox) {
     gap: 8px;
     padding: 10px 14px;
     border-radius: 10px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    box-shadow: 0 4px 20px var(--SmartThemeFastUIBGColor);
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255, 255, 255, 0.12));
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
     backdrop-filter: blur(8px);
-    background: color-mix(in srgb, var(--SmartThemeFastUIBGColor) 75%, transparent);
+    background: color-mix(in srgb, var(--SmartThemeFastUIBGColor, var(--SmartThemeBlurTintColor, rgba(0, 0, 0, 0.75))) 80%, transparent);
+    color: var(--SmartThemeBodyColor, inherit);
     user-select: none;
 }
 
