@@ -1,5 +1,12 @@
 [
   {
+    "version": "2.8.4",
+    "date": "2026.12.21",
+    "changes": [
+      "style: 改用 SillyTavern 原生主題 CSS 變數取代寫死的深色底色與固定灰字，改善淺色主題下的閱讀對比。"
+    ]
+  },
+  {
     "version": "2.8.3",
     "date": "2026.11.24",
     "changes": [
