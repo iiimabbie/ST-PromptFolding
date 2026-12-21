@@ -57,3 +57,8 @@ Attack / Defense
 1. In SillyTavern's **Extensions** tab, choose **Install extension** and enter `https://github.com/iiimabbie/ST-PromptFolding`.
 2. Keep the extension folder named `ST-PromptFolding` and enable **Prompt Folding**.
 3. Open the OpenAI/Chat Completion Prompt Manager; the extension works there.
+
+## Links
+
+- [Discord](https://discord.gg/P6kR5dpFVh): questions and bug reports
+- [Coffee & Cigarettes (C&C) on Notion](https://classy-christmas-5c1.notion.site/C-C-4188b3769594807babe7d3fd4074d118): other works by iiimabbie

@@ -57,3 +57,8 @@
 1. 在 SillyTavern 的 **擴充功能** 分頁中，選擇 **安裝擴充功能**，輸入 `https://github.com/iiimabbie/ST-PromptFolding` 安裝。
 2. 保持擴充功能資料夾名稱為 `ST-PromptFolding`，並啟用 **Prompt Folding**。
 3. 開啟 OpenAI／Chat Completion 提示詞管理器，擴充功能會在此運作。
+
+## 連結
+
+- [Discord](https://discord.gg/P6kR5dpFVh)：提問與回報問題
+- [咖啡與菸｜C&C Notion](https://classy-christmas-5c1.notion.site/C-C-4188b3769594807babe7d3fd4074d118)：iiimabbie 的其他作品
